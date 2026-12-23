@@ -589,6 +589,10 @@ body.is-portrait .fb-bot{ width:20px; height:20px; }
 @keyframes fb-coach-in-at{ from{ transform:translateY(10px); } }
 @media (prefers-reduced-motion: reduce){ .fb-coach{ animation:none; transition:none; } }
 </style>
+<style id="fb-read">/* words that can be read, light and dark (check-contrast.js, 23 Dec 2026) */
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .eyebrow{ color:#f4eef2; } :root:not([data-theme="light"]) .icon{ color:#f4eef2; } }
+:root[data-theme="dark"] .eyebrow{ color:#f4eef2; } :root[data-theme="dark"] .icon{ color:#f4eef2; }
+</style>
 </head>
 <body>
   <div class="wrap">
